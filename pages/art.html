@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Galerías y espacios para compartir fan art de nueve comunidades de videojuegos.">
+    <title>Comunidades y galería | Gruby Master</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <script src="../assets/js/app.js" defer></script>
+  </head>
+  <body data-asset-base="../assets/images/fandoms/">
+    <header class="site-header">
+      <a class="brand" href="../index.html" aria-label="Gruby Master, inicio">
+        <span>Gruby <strong>Master</strong></span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="../index.html">Inicio</a>
+        <a aria-current="page" href="art.html">Comunidades</a>
+        <a href="registrate.html">Comparte</a>
+        <a href="ayuda.html">Ayuda</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-intro">
+        <p class="eyebrow">Galería comunitaria</p>
+        <h1>Un espacio para cada aventura.</h1>
+        <p>Encuentra tu fandom, explora su colección y comparte una creación con la comunidad. Cada sección tiene una identidad y una descripción propias.</p>
+      </section>
+
+      <div id="fandom-communities" aria-live="polite"></div>
+
+      <section class="share-panel" aria-labelledby="share-title">
+        <p class="eyebrow">Abre la conversación</p>
+        <h2 id="share-title">Comparte tu creación</h2>
+        <p>Elige una comunidad y añade una imagen para verla en el muro de esta página. Puedes aportar fan art, capturas, bocetos o ideas respetuosas con sus autores.</p>
+        <div class="note-box">Esta demostración no tiene servidor: el aporte solo se muestra temporalmente en tu navegador y no se envía ni se guarda en línea.</div>
+
+        <form class="share-form" id="share-form">
+          <label class="form-field">
+            Comunidad
+            <select id="share-game" name="game" required></select>
+          </label>
+          <label class="form-field">
+            Tu nombre o alias
+            <input id="share-creator" name="creator" type="text" maxlength="60" placeholder="¿Cómo te llamamos?">
+          </label>
+          <label class="form-field form-field-wide">
+            Título de tu aporte
+            <input id="share-title-input" name="title" type="text" maxlength="90" placeholder="Un nombre para tu creación" required>
+          </label>
+          <label class="form-field form-field-wide">
+            Descripción (opcional)
+            <textarea id="share-description" name="description" maxlength="500" placeholder="Cuéntanos qué inspiró esta pieza..."></textarea>
+          </label>
+          <label class="form-field form-field-wide">
+            Imagen (máximo 5 MB)
+            <input id="share-image" name="image" type="file" accept="image/*" required>
+          </label>
+          <img class="image-preview" id="image-preview" alt="Vista previa de la imagen seleccionada" hidden>
+          <button class="button button-primary" type="submit">Añadir vista previa <span aria-hidden="true">→</span></button>
+          <p class="form-status form-field-wide" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="community-posts" id="community-posts" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand brand-small" href="../index.html"><img src="../assets/images/site/logo.png" alt="" width="36" height="36"><span>Gruby <strong>Master</strong></span></a>
+      <p>Un espacio para celebrar el arte y las comunidades de videojuegos.</p>
+      <div class="footer-links">
+        <a href="autor.html">Acerca del proyecto</a>
+        <a href="politicas.html">Privacidad</a>
+        <a href="ayuda.html">Ayuda</a>
+      </div>
+    </footer>
+  </body>
+</html>
